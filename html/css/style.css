@@ -1,5 +1,5 @@
 /* dw_loadscreen by Dreamworks Development
-   Colours come from the theme (config.lua -> Config.Theme). Each theme sets RGB triplets,
+   Colors come from the theme (config.lua -> Config.Theme). Each theme sets RGB triplets,
    everything else is derived from them. */
 
 @font-face { font-family: 'Space Grotesk'; font-weight: 400; font-display: block; src: url('../fonts/space-grotesk-latin-400-normal.woff2') format('woff2'); }
@@ -308,18 +308,6 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
 .chip i { font-size: 0.72rem; }
 .chip b { color: var(--cream); font-weight: 700; }
 .chip small { font-size: 0.68rem; color: var(--faint); margin-left: -0.4rem; }
-.chip--live { color: var(--accent2); font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; }
-
-.pulse { position: relative; width: 0.42rem; height: 0.42rem; border-radius: 50%; background: var(--accent2); }
-.pulse::after {
-  content: '';
-  position: absolute;
-  inset: 0;
-  border-radius: 50%;
-  background: var(--accent2);
-  animation: pulse 2s ease-out infinite;
-}
-@keyframes pulse { to { transform: scale(3); opacity: 0; } }
 
 /* The logo is shown as it is: no glow, rotation or distortion */
 .hero__logo { height: 11rem; width: auto; max-width: 30rem; object-fit: contain; margin-bottom: 1.4rem; }
@@ -451,7 +439,7 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
   backdrop-filter: blur(1rem);
 }
 
-/* Corner brackets top left and bottom right in the accent colour */
+/* Corner brackets top left and bottom right in the accent color */
 .card::before, .card::after {
   content: '';
   position: absolute;
@@ -702,7 +690,7 @@ kbd {
 .perf-low .bg__scene { animation: none; }
 .perf-low .bg__bokeh, .perf-low .bg__grain { display: none; }
 .perf-low .bg__slides > div { animation: none; inset: 0; }
-.perf-low .pulse::after, .perf-low .dots i { animation: none; }
+.perf-low .dots i { animation: none; }
 .perf-low .dots i { opacity: 0.6; }
 
 @media (prefers-reduced-motion: reduce) {
