@@ -19,7 +19,7 @@ Config.CustomTheme = {
     Accent = '#c1121f',
     AccentBright = '#e0313d',
     Highlight = '#ffcf4a',
-    -- Rotates the colours of the city scene, in degrees (0 = red night sky)
+    -- Rotates the colors of the city scene, in degrees (0 = red night sky)
     SceneHue = 0,
 }
 

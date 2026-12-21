@@ -8,7 +8,7 @@ First public release.
   (core, resources, map, session) plus the current file
 - Background: animated Los Santos night scene, image slideshow or looping `.webm` video,
   falls back to the scene when images or the video are missing
-- 5 colour themes (crimson, ocean, emerald, violet, amber) or your own colours
+- 5 color themes (crimson, ocean, emerald, violet, amber) or your own colors
 - Server name, slogan and logo from `config.lua`. Without a logo a monogram of the server name is shown
 - Player name, player count, clock, link buttons (Discord, website, shop …), upcoming events and rotating tips.
   Past events hide themselves

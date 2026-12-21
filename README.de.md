@@ -12,7 +12,7 @@ Alles wird in einer `config.lua` eingestellt.
 
 🇬🇧 English version: [README.md](README.md)
 
-<p align="center"><img src=".github/assets/preview.jpg" alt="DW Loadscreen" width="100%"></p>
+<p align="center"><img src="https://store.dreamworksrp.de/assets/img/products/loadscreen/01_hero.jpg" alt="DW Loadscreen" width="100%"></p>
 <p align="center"><sub>Browser-Vorschau mit der Standard-Config, kein Screenshot aus dem Spiel.</sub></p>
 
 ## Funktionen
@@ -30,7 +30,7 @@ Alles wird in einer `config.lua` eingestellt.
 - **Modus für schwache PCs**
 - **Englisch und Deutsch**, keine Anfragen ins Internet (Schriften und Icons sind dabei)
 
-<p align="center"><img src=".github/assets/themes.jpg" alt="Farbthemen" width="100%"></p>
+<p align="center"><img src="https://store.dreamworksrp.de/assets/img/products/loadscreen/02_themes.jpg" alt="Farbthemen" width="100%"></p>
 <p align="center"><sub>Die vier anderen Themen, Browser-Vorschau.</sub></p>
 
 ## Installation

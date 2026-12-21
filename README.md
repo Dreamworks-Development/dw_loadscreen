@@ -7,19 +7,19 @@
 
 # DW Loadscreen
 
-A free loading screen for FiveM with real loading progress, colour themes, events, tips and a music player.
+A free loading screen for FiveM with real loading progress, color themes, events, tips and a music player.
 Everything is set up in one `config.lua`.
 
 🇩🇪 Deutsche Version: [README.de.md](README.de.md)
 
-<p align="center"><img src=".github/assets/preview.jpg" alt="DW Loadscreen" width="100%"></p>
+<p align="center"><img src="https://store.dreamworksrp.de/assets/img/products/loadscreen/01_hero.jpg" alt="DW Loadscreen" width="100%"></p>
 <p align="center"><sub>Browser preview with the default config, not an in-game screenshot.</sub></p>
 
 ## Features
 
 - **Real progress**: one percentage and four named phases (core, resources, map, session), fed by the FiveM loading events, plus the file that is loading right now
 - **Three backgrounds**: an animated Los Santos night scene (no files needed), an image slideshow or a looping video
-- **5 colour themes** or your own colours: `crimson`, `ocean`, `emerald`, `violet`, `amber`, `custom`
+- **5 color themes** or your own colors: `crimson`, `ocean`, `emerald`, `violet`, `amber`, `custom`
 - **Your branding**: server name, slogan and logo. Without a logo a monogram of your server name is shown
 - **Player info**: name of the connecting player, player count, clock
 - **Buttons** for Discord, website, shop or anything else, with any Font Awesome icon
@@ -30,7 +30,7 @@ Everything is set up in one `config.lua`.
 - **Low performance mode** for weak PCs
 - **English and German**, no external requests (fonts and icons are bundled)
 
-<p align="center"><img src=".github/assets/themes.jpg" alt="Colour themes" width="100%"></p>
+<p align="center"><img src="https://store.dreamworksrp.de/assets/img/products/loadscreen/02_themes.jpg" alt="Color themes" width="100%"></p>
 <p align="center"><sub>The four other themes, browser preview.</sub></p>
 
 ## Installation
