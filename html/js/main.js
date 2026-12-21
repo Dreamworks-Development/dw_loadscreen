@@ -67,7 +67,6 @@
   const LOCALES = {
     en: {
       connected: 'Connected via FiveM',
-      online: 'Online',
       events: 'Events',
       phases: ['Core', 'Resources', 'Map', 'Session'],
       stages: ['Starting the game', 'Loading resources', 'Building the map', 'Joining the server'],
@@ -92,7 +91,6 @@
     },
     de: {
       connected: 'Verbunden über FiveM',
-      online: 'Online',
       events: 'Events',
       phases: ['Kern', 'Ressourcen', 'Karte', 'Sitzung'],
       stages: ['Spiel wird gestartet', 'Ressourcen werden geladen', 'Karte wird aufgebaut', 'Verbindung zum Server'],
@@ -312,7 +310,7 @@
     requestAnimationFrame(tick);
   }
 
-  /** Soft city lights in the theme colours, drifting slowly and following the mouse a little. */
+  /** Soft city lights in the theme colors, drifting slowly and following the mouse a little. */
   function initBokeh() {
     const canvas = $('#bokeh');
     const ctx = canvas.getContext('2d');
