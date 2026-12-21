@@ -1,0 +1,11 @@
+name: Feature request
+description: An idea for the loading screen
+labels: [enhancement]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: Your idea
+      description: What should the loading screen do and why would it help your server?
+    validations:
+      required: true

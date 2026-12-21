@@ -1,0 +1,45 @@
+name: Bug report
+description: Something does not work as described
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: Thanks for reporting! Please fill in as much as you can, it makes fixing much faster.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What did you do, what did you expect and what happened instead? Screenshots help a lot.
+    validations:
+      required: true
+  - type: textarea
+    id: config
+    attributes:
+      label: Changed config options
+      description: Which options in config.lua did you change? (Theme, Background mode, ShutdownMode …)
+      render: lua
+  - type: textarea
+    id: errors
+    attributes:
+      label: Errors
+      description: Copy errors from the F8 console and the server console.
+      render: text
+  - type: input
+    id: version
+    attributes:
+      label: dw_loadscreen version
+      placeholder: "1.0.0"
+    validations:
+      required: true
+  - type: dropdown
+    id: framework
+    attributes:
+      label: Framework
+      options: [qbx_core, qb-core, ESX, other, no framework]
+    validations:
+      required: true
+  - type: input
+    id: multichar
+    attributes:
+      label: Multicharacter / spawn script
+      placeholder: "e.g. qbx_core multicharacter, esx_multicharacter, none"
