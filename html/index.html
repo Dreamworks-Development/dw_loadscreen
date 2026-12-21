@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en" data-theme="crimson">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Loading</title>
+  <!-- Font Awesome Free 6.7.2, bundled locally (icons CC BY 4.0, fonts SIL OFL 1.1, code MIT) -->
+  <link rel="stylesheet" href="vendor/fontawesome/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div id="app" class="is-booting">
+
+  <!-- Background: scene, slideshow or video (config.lua -> Config.Background.Mode) -->
+  <div class="bg" id="bg" aria-hidden="true">
+    <div class="bg__scene" id="bgScene"></div>
+    <canvas class="bg__bokeh" id="bokeh"></canvas>
+    <div class="bg__palms" id="bgPalms"></div>
+    <div class="bg__slides" id="bgSlides"></div>
+    <video class="bg__video" id="bgVideo" muted loop playsinline preload="auto"></video>
+    <div class="bg__dim"></div>
+    <div class="bg__shade"></div>
+    <div class="bg__scan"></div>
+    <div class="bg__grain" id="grain"></div>
+  </div>
+
+  <div class="ui" id="ui">
+
+    <header class="top">
+      <div class="brand">
+        <span class="brand__mark" id="brandMark"></span>
+        <span class="brand__text">
+          <b id="serverName"></b>
+          <small id="slogan"></small>
+        </span>
+      </div>
+
+      <div class="top__right">
+        <nav class="links" id="links"></nav>
+        <div class="user" id="user" hidden>
+          <span class="user__avatar" id="userAvatar"></span>
+          <span class="user__meta">
+            <b id="userName"></b>
+            <small data-t="connected"></small>
+          </span>
+        </div>
+      </div>
+    </header>
+
+    <main class="hero">
+      <div class="chips">
+        <span class="chip" id="statPlayers" hidden>
+          <i class="fa-solid fa-users"></i>
+          <b id="players">0</b><small id="maxPlayers">/0</small>
+        </span>
+        <span class="chip chip--live">
+          <i class="pulse"></i><span data-t="online"></span>
+        </span>
+        <span class="chip">
+          <i class="fa-regular fa-clock"></i>
+          <span id="clock">--:--</span>
+        </span>
+      </div>
+
+      <img class="hero__logo" id="heroLogo" alt="" hidden>
+      <h1 class="hero__title" id="title"></h1>
+      <p class="hero__text" id="greeting"></p>
+
+      <section class="load" id="load">
+        <div class="load__head">
+          <div class="load__pct"><span id="pct">0</span><small>%</small></div>
+          <div class="load__status">
+            <span class="load__stage">
+              <span id="stageTitle"></span>
+              <span class="dots" aria-hidden="true"><i></i><i></i><i></i></span>
+            </span>
+            <span class="load__log" id="log"></span>
+          </div>
+        </div>
+        <ol class="phases" id="phases"></ol>
+      </section>
+    </main>
+
+    <aside class="side">
+      <section class="card" id="events" hidden>
+        <h2 class="card__head">
+          <span class="card__icon card__icon--hl"><i class="fa-regular fa-calendar"></i></span>
+          <span data-t="events"></span>
+        </h2>
+        <div class="card__scroll" id="eventList"></div>
+      </section>
+    </aside>
+
+    <footer class="bottom">
+      <div class="tip" id="tip">
+        <span class="tip__icon"><i class="fa-regular fa-lightbulb"></i></span>
+        <p class="tip__text" id="tipText"></p>
+      </div>
+
+      <div class="music" id="music" hidden>
+        <button class="music__icon" id="musicNext" type="button">
+          <i class="fa-solid fa-forward-step"></i>
+        </button>
+        <button class="music__play" id="musicToggle" type="button">
+          <i class="fa-solid fa-pause i-pause"></i>
+          <i class="fa-solid fa-play i-play"></i>
+        </button>
+        <div class="music__meta">
+          <span class="music__title" id="musicTitle">-</span>
+          <span class="music__time" id="musicTime">0:00 / 0:00</span>
+          <span class="music__hint" id="musicHint"></span>
+        </div>
+        <div class="music__volume" id="musicVolume">
+          <button class="music__mute" id="musicMute" type="button">
+            <i class="fa-solid fa-volume-xmark v0"></i>
+            <i class="fa-solid fa-volume-low v1"></i>
+            <i class="fa-solid fa-volume-high v2"></i>
+          </button>
+          <input class="music__vol" id="musicVol" type="range" min="0" max="100" value="25">
+          <span class="music__pct" id="musicPct">25</span>
+        </div>
+      </div>
+
+      <div class="bottom__meta">
+        <span class="keys" id="keys"></span>
+        <span class="credit" id="credit" hidden>Made by <b>Dreamworks Development</b></span>
+      </div>
+    </footer>
+  </div>
+
+  <div class="peek" id="peek" aria-hidden="true"></div>
+</div>
+
+<script src="js/main.js"></script>
+</body>
+</html>
