@@ -1,0 +1,11 @@
+# Local preview tools and server-specific presets, not part of the public resource
+dev/
+presets/
+
+# OS / editor files
+Thumbs.db
+Desktop.ini
+.DS_Store
+.vscode/
+.idea/
+*.bak

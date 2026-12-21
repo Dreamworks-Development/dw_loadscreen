@@ -1,0 +1,10 @@
+# Consistent line endings for everyone who clones or forks
+* text=auto eol=lf
+*.png binary
+*.jpg binary
+*.woff2 binary
+
+# Not part of the resource - left out of "Code -> Download ZIP"
+.github/ export-ignore
+.gitattributes export-ignore
+.gitignore export-ignore
